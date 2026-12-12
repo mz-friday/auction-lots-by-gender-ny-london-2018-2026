@@ -49,6 +49,7 @@ This preview shows six of the 45,884 lots and 14 of the 50 columns in `data/lots
 - **Wang, Gates, Resch and Barabási, "Quantifying institutional gender inequality in contemporary visual art", Nature Communications, 2026** Replication data at [doi:10.7910/DVN/ZTWCZR](https://doi.org/10.7910/DVN/ZTWCZR).
 - **Fraiberger, Sinatra, Resch, Riedl and Barabási, "Quantifying reputation and success in art", Science, 2018** Replication data at [doi:10.7910/DVN/PGICDM](https://doi.org/10.7910/DVN/PGICDM).
 
+<!-- 
 ## Running the code
 
 These commands redraw the essay's four figures from `data/lots.parquet`. Each script writes its image and a CSV of the numbers behind it into `code/figures/`.
@@ -63,6 +64,7 @@ python -m venv .venv
 ```
 
 The other scripts in `code/` collected and built the lot table. They are included to record the method and do not run from this repository, because the saved web pages and working tables they read are not included.
+-->
 
 ## Care in use
 
